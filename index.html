@@ -1,0 +1,7 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>KasiWorld</title>
+<style>body{font-family:Arial;margin:0;background:#f4f6f4;padding-bottom:80px}header{background:#087f3f;color:#fff;padding:20px}.gold{color:#ffd23f}.card{background:#fff;margin:12px;padding:16px;border-radius:16px}button{background:#087f3f;color:#fff;border:0;padding:12px;border-radius:12px;font-size:16px}input,select{width:92%;padding:12px;margin:6px 0;border-radius:10px;border:1px solid #ccc;font-size:16px}nav{position:fixed;bottom:0;left:0;right:0;background:#fff;display:flex;justify-content:space-around;padding:10px}nav button{background:#fff;color:#087f3f;font-size:13px}.page{display:none}.active{display:block}.price{color:#087f3f;font-weight:bold;font-size:20px}</style></head>
+<body><header><h1>Kasi<span class="gold">World</span></h1><p>From Kasi to the World</p>
+<select id="town" onchange="render()"><option>Hoyi</option><option>Barberton</option><option>Emjindini</option><option>Mbombela</option></select></header>
+
+<div id="home" class="page active"><div class="card"><h2 id="hello">Sawubona Hoyi</h2><button onclick="show('market')">Market</button> <button onclick="show('transport')">Transport</button><br>
